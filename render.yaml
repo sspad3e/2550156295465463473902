@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: 2550156295465463473902
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --timeout 60
